@@ -15,8 +15,8 @@
     "typecheck": "turbo run typecheck"
   },
   "devDependencies": {
-    "turbo": "2.11.8",
+    "turbo": "2.11.17",
     "typescript": "5.9.3",
-    "web-ext": "10.8.0"
+    "web-ext": "10.10.0"
   }
 }
